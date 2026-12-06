@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Ordering Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Restaurant Ordering Practice</h1>
+      <div class="user-bar" id="user-bar" hidden>
+        <div class="user-meta">
+          <p class="user-email" id="user-email"></p>
+          <p class="user-status" id="user-status"></p>
+        </div>
+        <button type="button" class="logout-button" id="logout-button">로그아웃</button>
+      </div>
+    </header>
+
+    <section class="auth-panel" id="auth-panel" aria-label="계정">
+      <h2 id="auth-title">로그인</h2>
+      <p class="auth-help" id="auth-help">이메일과 비밀번호로 로그인하세요.</p>
+      <p class="auth-notice" id="auth-notice" role="status" hidden></p>
+      <form class="auth-form" id="auth-form" method="post">
+        <label class="auth-field">
+          <span>이메일</span>
+          <input id="auth-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label class="auth-field">
+          <span>비밀번호</span>
+          <input id="auth-password" name="password" type="password" required minlength="6" autocomplete="current-password" placeholder="6자 이상">
+        </label>
+        <button type="submit" id="auth-submit">로그인</button>
+      </form>
+      <button type="button" class="auth-switch" id="auth-switch">계정이 없나요? 회원가입</button>
+      <button type="button" class="auth-switch" id="resend-button" hidden>인증 메일 다시 보내기</button>
+    </section>
+
+    <section class="chat" id="chat" hidden aria-live="polite" aria-label="Conversation">
+      <article class="message message--ai">
+        <div class="avatar" aria-hidden="true">AI</div>
+        <p class="bubble">Welcome to the restaurant. What would you like to order?</p>
+      </article>
+    </section>
+
+    <footer class="composer" hidden>
+      <form class="composer-form" id="composer-form">
+        <label class="visually-hidden" for="message-input">Message</label>
+        <input
+          id="message-input"
+          type="text"
+          placeholder="Type your message..."
+          autocomplete="off"
+          maxlength="280"
+        >
+        <button type="submit" id="send-button">Send</button>
+      </form>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
