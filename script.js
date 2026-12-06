@@ -375,7 +375,7 @@ function parseEnv(text) {
 
 async function connectSupabase() {
   try {
-   const url = 'https://lpxdiyudnjtqhwcypvcl.supabase.co/rest/v1/';
+   const url = 'https://lpxdyiudnjthqwcypvcl.supabase.co';
         const key = 'sb_publishable_RnbV5JZ_v6IQfKuRJ5saRw_mNcvEeJN';
 
     if (!url || !key) {
