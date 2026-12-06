@@ -375,8 +375,8 @@ function parseEnv(text) {
 
 async function connectSupabase() {
   try {
-   const url = 'https://enrekkyakvvcepkjqwtz.supabase.co';
-        const key = 'sb_publishable_4yF5se50keEQxJbGkGCsRg__pAlkC9c';
+   const url = 'https://lpxdiyudnjtqhwcypvcl.supabase.co/rest/v1/';
+        const key = 'sb_publishable_RnbV5JZ_v6IQfKuRJ5saRw_mNcvEeJN';
 
     if (!url || !key) {
       console.warn("Supabase: .env.local에 Project URL과 Publishable Key를 넣어 주세요.");
