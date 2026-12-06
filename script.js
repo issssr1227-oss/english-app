@@ -375,15 +375,8 @@ function parseEnv(text) {
 
 async function connectSupabase() {
   try {
-    const response = await fetch("./.env.local", { cache: "no-store" });
-    if (!response.ok) {
-      console.warn("Supabase: .env.local 파일을 읽지 못했습니다.");
-      return;
-    }
-
-    const env = parseEnv(await response.text());
-    const url = env.SUPABASE_URL;
-    const key = env.SUPABASE_PUBLISHABLE_KEY;
+   const url = 'https://enrekkyakvvcepkjqwtz.supabase.co';
+        const key = 'sb_publishable_4yF5se50keEQxJbGkGCsRg__pAlkC9c';
 
     if (!url || !key) {
       console.warn("Supabase: .env.local에 Project URL과 Publishable Key를 넣어 주세요.");
